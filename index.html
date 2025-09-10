@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halaman Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card" id="loginBox">
+      <div class="logo">
+          <img src="Google_2015_logo.svg" alt="Logo">
+      </div>
+      <h2>Login</h2>
+      <div id="errMsg" class="error"></div>
+
+      <div class="input-group">
+          <label for="user">Username/ID</label>
+          <input type="text" id="user" placeholder="Masukkan username">
+      </div>
+
+      <div class="input-group">
+          <label for="pass">Password</label>
+          <input type="password" id="pass" placeholder="Masukkan password">
+          <span class="toggle-password" onclick="lihatPass()">👁️</span>
+      </div>
+
+      <button onclick="doLogin()">Login</button>
+  </div>
+
+  <div class="card success" id="successBox" style="display:none;">
+      <h2>Anda berhasil login</h2>
+      <button onclick="keluar()">Logout</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
